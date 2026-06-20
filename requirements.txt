@@ -1,0 +1,46 @@
+# Core Django
+Django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+
+# Async / task queue
+celery[redis]
+django-celery-beat
+channels
+channels-redis
+
+# Database
+psycopg[binary]       # psycopg v3 (psycopg2-binary also present as fallback)
+redis
+
+# AI
+anthropic
+
+# SSO / auth
+django-allauth
+
+# Integrations
+slack_sdk
+msgraph-sdk                   # Microsoft Teams + Outlook
+google-api-python-client      # Google Calendar
+google-auth-httplib2
+google-auth-oauthlib
+
+# Security / encryption
+cryptography
+
+# Reporting
+openpyxl
+weasyprint
+
+# Already installed (pinned here for documentation)
+dj-database-url
+python-dotenv
+gunicorn
+whitenoise
+drf-yasg
+Pillow
+
+# Optional — enterprise SAML (requires native xmlsec1; install separately if needed)
+# python3-saml
